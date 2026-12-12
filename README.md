@@ -34,7 +34,22 @@ The project is structured modularly with separate interface (`.h`) and implement
 Make sure you have a standard C++ compiler installed (GCC/G++ recommended).
 
 ### Compilation
-To compile all the linked dependencies together into a single executable, run the following command in your terminal:
+The source files are in the `oop project` folder. Go into that folder first, then compile all the linked dependencies together into a single executable:
 
 ```bash
+cd "oop project"
 g++ main.cpp Person.cpp Student.cpp Subject.cpp Result.cpp -o academic_system
+```
+
+### Running
+On Linux or macOS:
+
+```bash
+./academic_system
+```
+
+On Windows:
+
+```powershell
+.\academic_system.exe
+```
